@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla Nutricional - Cereza Mathco</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f9f5f7 0%, #e8f5e8 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .nutrition-label {
+            width: 100%;
+            max-width: 400px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            border: 2px solid #8E0E49;
+        }
+        
+        .label-header {
+            background: linear-gradient(to right, #8E0E49, #C12B5A);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .label-header h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+        
+        .label-header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .product-name {
+            background: #A7C4A2;
+            color: #333;
+            padding: 15px;
+            text-align: center;
+            font-size: 20px;
+            font-weight: 700;
+        }
+        
+        .serving-info {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 2px solid #eee;
+        }
+        
+        .serving-info h2 {
+            color: #8E0E49;
+            margin-bottom: 5px;
+            font-size: 18px;
+        }
+        
+        .calories {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            background: #f8f8f8;
+        }
+        
+        .calories h2 {
+            font-size: 32px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .calories p {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .nutrients {
+            padding: 15px;
+        }
+        
+        .nutrient {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .nutrient:last-child {
+            border-bottom: none;
+        }
+        
+        .nutrient .name {
+            font-weight: 500;
+        }
+        
+        .nutrient .value {
+            font-weight: 600;
+        }
+        
+        .daily-value {
+            padding: 15px;
+            background: #f0f0f0;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            border-top: 2px solid #ddd;
+        }
+        
+        .ingredients {
+            padding: 15px;
+            border-top: 2px solid #eee;
+        }
+        
+        .ingredients h3 {
+            color: #8E0E49;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .ingredients p {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        
+        .benefits {
+            padding: 15px;
+            background: linear-gradient(to right, rgba(167, 196, 162, 0.2), rgba(255, 198, 216, 0.2));
+        }
+        
+        .benefits h3 {
+            color: #8E0E49;
+            margin-bottom: 10px;
+            font-size: 16px;
+            text-align: center;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .benefit-icon {
+            width: 24px;
+            height: 24px;
+            background: #8E0E49;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            flex-shrink: 0;
+            font-size: 12px;
+        }
+        
+        .benefit-text {
+            font-size: 14px;
+        }
+        
+        .footer {
+            padding: 15px;
+            text-align: center;
+            background: #333;
+            color: white;
+            font-size: 12px;
+        }
+        
+        @media (max-width: 450px) {
+            .nutrition-label {
+                max-width: 100%;
+            }
+            
+            .label-header h1 {
+                font-size: 20px;
+            }
+            
+            .product-name {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nutrition-label">
+        <div class="label-header">
+            <h1>CEREZA MATHCO</h1>
+            <p>INFORMACIÓN NUTRICIONAL</p>
+        </div>
+        
+        <div class="product-name">
+            Helado de Matcha con Cereza y Sésamo Negro
+        </div>
+        
+        <div class="serving-info">
+            <h2>Porción: 100 g (1 bola de helado)</h2>
+            <p>Porciones por envase: 1</p>
+        </div>
+        
+        <div class="calories">
+            <h2>185</h2>
+            <p>Calorías por porción</p>
+        </div>
+        
+        <div class="nutrients">
+            <div class="nutrient">
+                <span class="name">Grasa Total</span>
+                <span class="value">8.5g</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">- Grasa Saturada</span>
+                <span class="value">4.8g</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">- Grasa Insaturada</span>
+                <span class="value">3.2g</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">Colesterol</span>
+                <span class="value">25mg</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">Sodio</span>
+                <span class="value">45mg</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">Carbohidratos Totales</span>
+                <span class="value">24.3g</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">- Fibra Dietética</span>
+                <span class="value">2.1g</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">- Azúcares</span>
+                <span class="value">18.6g</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">Proteína</span>
+                <span class="value">4.2g</span>
+            </div>
+            <div class="nutrient">
+                <span class="name">Antioxidantes (catequinas)</span>
+                <span class="value">85mg</span>
+            </div>
+        </div>
+        
+        <div class="daily-value">
+            * Los porcentajes de valores diarios están basados en una dieta de 2000 calorías
+        </div>
+        
+        <div class="ingredients">
+            <h3>Ingredientes:</h3>
+            <p>Leche entera, crema de leche, cerezas naturales, azúcar, té matcha premium, semillas de sésamo negro, goma guar (estabilizante natural).</p>
+        </div>
+        
+        <div class="benefits">
+            <h3>Beneficios Nutricionales:</h3>
+            <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-heart"></i></div>
+                <div class="benefit-text">Alto contenido de antioxidantes del matcha</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-seedling"></i></div>
+                <div class="benefit-text">Grasas insaturadas beneficiosas del sésamo negro</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-apple-alt"></i></div>
+                <div class="benefit-text">Fibra natural de las cerezas y semillas</div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon"><i class="fas fa-ban"></i></div>
+                <div class="benefit-text">Sin colorantes ni conservantes artificiales</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>¡Disfruta sin culpa! | Cereza Mathco © 2023</p>
+        </div>
+    </div>
+</body>
+</html>
